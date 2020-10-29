@@ -7,7 +7,7 @@ The Sensor Development subteam is one of the Research and Fabrication subteams. 
 For our Dissolved Organic Sensor, this is a model of the developed casing used for sample testing. This houses the two sensors that record the turbidity of water samples.
 <a href="https://ibb.co/pxDtyXf"><img src="https://i.ibb.co/HVvWdgt/Screenshot-68.png" alt="Screenshot-68" border="0"></a>
 
-We are developing a Sludge Judge similar to this commercial example to determine sludge blanket height in the floc hoppers.
-https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.gogenlab.com%2Flab-supplies%2Fsampling-supplies%2Fsludge-judge-samplers%2Fnasco-sludge-judge%25C2%25AE-sampler-all-versions&psig=AOvVaw1rglpEtp6uTgoTZTbl9tuK&ust=1604098083102000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCJDqx5jx2uwCFQAAAAAdAAAAABAD
+We are developing a Sludge Judge similar to this Nasco commercial example to determine sludge blanket height in the floc hoppers.
+https://www.gogenlab.com/sites/default/files/styles/product/public/nasco_c09247wa_sludge_judge.jpg?itok=wj5muKrg
 
 In the future, we plan to compare results to market turbidimeters and produce a calibration curve for the dissolved organics sensor and design a preliminary model of a sludge judge.
