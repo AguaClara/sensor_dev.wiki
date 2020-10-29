@@ -8,6 +8,7 @@ For our Dissolved Organic Sensor, this is a model of the developed casing used f
 <a href="https://ibb.co/pxDtyXf"><img src="https://i.ibb.co/HVvWdgt/Screenshot-68.png" alt="Screenshot-68" border="0"></a>
 
 We are developing a Sludge Judge similar to this Nasco commercial example to determine sludge blanket height in the floc hoppers.
+
 <a href="https://ibb.co/L6PQN7x"><img src="https://i.ibb.co/HY2Nh8t/nasco-c09247wa-sludge-judge.jpg" alt="nasco-c09247wa-sludge-judge" border="0"></a>
 
 In the future, we plan to compare results to market turbidimeters and produce a calibration curve for the dissolved organics sensor and design a preliminary model of a sludge judge.
